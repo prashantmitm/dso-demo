@@ -38,8 +38,8 @@ spec:
       imagePullPolicy: Always
       env:
         - name: container
-          value: docker    
-          command:
+          value: docker
+      command:
         - sleep
       args:
         - 99d
@@ -60,7 +60,7 @@ spec:
       projected:
         sources:
           - secret:
-              name: regcred dckr_pat_U5UxIfCIq0Ewv1GdO5aw2IiiPbs              
+              name: regcred
               items:
                 - key: .dockerconfigjson
                   path: config.json
