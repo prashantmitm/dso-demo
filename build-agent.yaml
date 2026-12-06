@@ -48,14 +48,11 @@ spec:
           mountPath: /kaniko/.docker
   volumes:
     - name: m2
-      hostPath:
-        path: /tmp/.m2/
+      emptyDir: {}
     - name: docker-sock
-      hostPath:
-        path: /var/run
+      emptyDir: {}
     - name: trivycache
-      hostPath:
-        path: /tmp/trivycache/
+      emptyDir: {}
     - name: jenkins-docker-cfg
       projected:
         sources:
